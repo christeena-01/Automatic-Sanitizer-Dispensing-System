@@ -1,1 +1,1 @@
-# Automatic-Sanitizer-Dispensing-System
+# Automatic Sanitizer Dispensing System
